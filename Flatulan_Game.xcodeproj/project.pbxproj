@@ -1,0 +1,318 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EBCA46B82DB4F1C700F07BE7 /* Utilties_Globals.cpp in Sources */ = {isa = PBXBuildFile; fileRef = EBCA46B62DB4F1C700F07BE7 /* Utilties_Globals.cpp */; };
+		EBFEF5CE2DB4C3FB008423F3 /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = EBFEF5CD2DB4C3FB008423F3 /* main.cpp */; };
+		EBFEF5D62DB4C411008423F3 /* Game.cpp in Sources */ = {isa = PBXBuildFile; fileRef = EBFEF5D42DB4C411008423F3 /* Game.cpp */; };
+		EBFEF5DC2DB4C43E008423F3 /* City.cpp in Sources */ = {isa = PBXBuildFile; fileRef = EBFEF5DA2DB4C43E008423F3 /* City.cpp */; };
+		EBFEF5DF2DB4C453008423F3 /* Player.cpp in Sources */ = {isa = PBXBuildFile; fileRef = EBFEF5DD2DB4C453008423F3 /* Player.cpp */; };
+		EBFEF5E22DB4C45B008423F3 /* Flatulan.cpp in Sources */ = {isa = PBXBuildFile; fileRef = EBFEF5E02DB4C45B008423F3 /* Flatulan.cpp */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		EBFEF5C82DB4C3FB008423F3 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		EB40CB5B2DB4E8FD0047983F /* GlobalsAndUtilities.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GlobalsAndUtilities.h; sourceTree = "<group>"; };
+		EBCA46B62DB4F1C700F07BE7 /* Utilties_Globals.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Utilties_Globals.cpp; sourceTree = "<group>"; };
+		EBCA46B72DB4F1C700F07BE7 /* Utilties_Globals.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Utilties_Globals.hpp; sourceTree = "<group>"; };
+		EBFEF5CA2DB4C3FB008423F3 /* Flatulan_Game */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = Flatulan_Game; sourceTree = BUILT_PRODUCTS_DIR; };
+		EBFEF5CD2DB4C3FB008423F3 /* main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
+		EBFEF5D42DB4C411008423F3 /* Game.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Game.cpp; sourceTree = "<group>"; };
+		EBFEF5D52DB4C411008423F3 /* Game.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Game.hpp; sourceTree = "<group>"; };
+		EBFEF5DA2DB4C43E008423F3 /* City.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = City.cpp; sourceTree = "<group>"; };
+		EBFEF5DB2DB4C43E008423F3 /* City.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = City.hpp; sourceTree = "<group>"; };
+		EBFEF5DD2DB4C453008423F3 /* Player.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Player.cpp; sourceTree = "<group>"; };
+		EBFEF5DE2DB4C453008423F3 /* Player.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Player.hpp; sourceTree = "<group>"; };
+		EBFEF5E02DB4C45B008423F3 /* Flatulan.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Flatulan.cpp; sourceTree = "<group>"; };
+		EBFEF5E12DB4C45B008423F3 /* Flatulan.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Flatulan.hpp; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EBFEF5C72DB4C3FB008423F3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EBFEF5C12DB4C3FB008423F3 = {
+			isa = PBXGroup;
+			children = (
+				EBFEF5CC2DB4C3FB008423F3 /* Flatulan_Game */,
+				EBFEF5CB2DB4C3FB008423F3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EBFEF5CB2DB4C3FB008423F3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EBFEF5CA2DB4C3FB008423F3 /* Flatulan_Game */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EBFEF5CC2DB4C3FB008423F3 /* Flatulan_Game */ = {
+			isa = PBXGroup;
+			children = (
+				EBFEF5CD2DB4C3FB008423F3 /* main.cpp */,
+				EBFEF5E02DB4C45B008423F3 /* Flatulan.cpp */,
+				EBFEF5E12DB4C45B008423F3 /* Flatulan.hpp */,
+				EBFEF5DD2DB4C453008423F3 /* Player.cpp */,
+				EBFEF5DE2DB4C453008423F3 /* Player.hpp */,
+				EBFEF5DA2DB4C43E008423F3 /* City.cpp */,
+				EBFEF5DB2DB4C43E008423F3 /* City.hpp */,
+				EBFEF5D42DB4C411008423F3 /* Game.cpp */,
+				EBFEF5D52DB4C411008423F3 /* Game.hpp */,
+				EB40CB5B2DB4E8FD0047983F /* GlobalsAndUtilities.h */,
+				EBCA46B62DB4F1C700F07BE7 /* Utilties_Globals.cpp */,
+				EBCA46B72DB4F1C700F07BE7 /* Utilties_Globals.hpp */,
+			);
+			path = Flatulan_Game;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EBFEF5C92DB4C3FB008423F3 /* Flatulan_Game */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EBFEF5D12DB4C3FB008423F3 /* Build configuration list for PBXNativeTarget "Flatulan_Game" */;
+			buildPhases = (
+				EBFEF5C62DB4C3FB008423F3 /* Sources */,
+				EBFEF5C72DB4C3FB008423F3 /* Frameworks */,
+				EBFEF5C82DB4C3FB008423F3 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Flatulan_Game;
+			productName = Flatulan_Game;
+			productReference = EBFEF5CA2DB4C3FB008423F3 /* Flatulan_Game */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EBFEF5C22DB4C3FB008423F3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1510;
+				TargetAttributes = {
+					EBFEF5C92DB4C3FB008423F3 = {
+						CreatedOnToolsVersion = 15.1;
+					};
+				};
+			};
+			buildConfigurationList = EBFEF5C52DB4C3FB008423F3 /* Build configuration list for PBXProject "Flatulan_Game" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EBFEF5C12DB4C3FB008423F3;
+			productRefGroup = EBFEF5CB2DB4C3FB008423F3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EBFEF5C92DB4C3FB008423F3 /* Flatulan_Game */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EBFEF5C62DB4C3FB008423F3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EBFEF5CE2DB4C3FB008423F3 /* main.cpp in Sources */,
+				EBCA46B82DB4F1C700F07BE7 /* Utilties_Globals.cpp in Sources */,
+				EBFEF5D62DB4C411008423F3 /* Game.cpp in Sources */,
+				EBFEF5E22DB4C45B008423F3 /* Flatulan.cpp in Sources */,
+				EBFEF5DC2DB4C43E008423F3 /* City.cpp in Sources */,
+				EBFEF5DF2DB4C453008423F3 /* Player.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		EBFEF5CF2DB4C3FB008423F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		EBFEF5D02DB4C3FB008423F3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		EBFEF5D22DB4C3FB008423F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				HEADER_SEARCH_PATHS = "\"$(SRCROOT)/Flatulan_Game\"";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		EBFEF5D32DB4C3FB008423F3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				HEADER_SEARCH_PATHS = "\"$(SRCROOT)/Flatulan_Game\"";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EBFEF5C52DB4C3FB008423F3 /* Build configuration list for PBXProject "Flatulan_Game" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EBFEF5CF2DB4C3FB008423F3 /* Debug */,
+				EBFEF5D02DB4C3FB008423F3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EBFEF5D12DB4C3FB008423F3 /* Build configuration list for PBXNativeTarget "Flatulan_Game" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EBFEF5D22DB4C3FB008423F3 /* Debug */,
+				EBFEF5D32DB4C3FB008423F3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EBFEF5C22DB4C3FB008423F3 /* Project object */;
+}
