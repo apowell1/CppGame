@@ -21,6 +21,44 @@ The game takes place on a 2D discrete grid (default $9 \times 9$) containing:
 
 ---
 
+## Mathematical & Probabilistic Modeling
+
+The simulation models discrete 2D spatial stochastic processes, Markovian random walks on bounded lattices, and Bernoulli trials:
+
+### 1. Bounded 2D Random Walk (Markov Chain on a Finite Lattice)
+Each Flatulan moves on a discrete 2D lattice \(S = \{1, \dots, R\} \times \{1, \dots, C\}\). Let \((r_t, c_t) \in S\) denote the coordinate of a Flatulan at turn \(t\). The transition probability to state \((r_{t+1}, c_{t+1})\) is governed by uniform selection over valid orthogonal steps \(D = \{\text{UP}, \text{DOWN}, \text{LEFT}, \text{RIGHT}\}\):
+\[
+P((r_{t+1}, c_{t+1}) \mid (r_t, c_t)) = \frac{1}{|D|} \sum_{d \in D} \mathbf{1}_{\{\text{step}(r_t, c_t, d) = (r_{t+1}, c_{t+1})\}}
+\]
+Subject to reflective boundary conditions (if a proposed step falls out of bounds or attempts to step directly onto the player's coordinate \((r_{\text{player}}, c_{\text{player}})\), the position remains unchanged: \((r_{t+1}, c_{t+1}) = (r_t, c_t)\)).
+
+### 2. Preaching & Conversion Dynamics (Independent Bernoulli Trials)
+Let \(N_{\text{adj}}\) be the number of Flatulans in the Chebyshev-1 neighborhood (Moore neighborhood) of the player:
+\[
+\mathcal{N}(r_p, c_p) = \left\{ (r, c) \in S \mid \max(|r - r_p|, |c - c_p|) = 1 \right\}
+\]
+When the player preaches, each Flatulan \(k \in \mathcal{N}(r_p, c_p)\) undergoes an independent Bernoulli trial with success parameter \(p = \frac{2}{3}\):
+\[
+X_k \sim \text{Bernoulli}\left(p = \frac{2}{3}\right)
+\]
+The total number of converted Flatulans \(K\) in a single preach action follows a Binomial distribution:
+\[
+K \sim \text{Binomial}\left(N_{\text{adj}}, \frac{2}{3}\right), \quad \mathbb{E}[K] = \frac{2}{3} N_{\text{adj}}, \quad \text{Var}(K) = \frac{2}{9} N_{\text{adj}}
+\]
+
+### 3. Attack Coupling (von Neumann Neighborhood)
+At the conclusion of each turn, damage is inflicted deterministically by all Flatulans in the Manhattan-1 neighborhood (von Neumann neighborhood) of the player:
+\[
+\mathcal{V}(r_p, c_p) = \left\{ (r, c) \in S \mid |r - r_p| + |c - c_p| = 1 \right\}
+\]
+Total health damage per turn \(\Delta H\) is the random variable:
+\[
+\Delta H = \sum_{k=1}^{N_{\text{total}}} \mathbf{1}_{\{(r_k, c_k) \in \mathcal{V}(r_p, c_p)\}}
+\]
+Survival to turn \(T\) requires \(\sum_{t=1}^T \Delta H_t < H_{\text{init}}\).
+
+---
+
 ## Tech Stack & Language Features
 
 - **Language**: C++ (C++11/C++14/C++17 compatible)
