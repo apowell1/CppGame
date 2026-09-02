@@ -1,4 +1,4 @@
 {
   "name": "Flatulan C++ Game",
-  "install": "make"
+  "install": "make -C /agent/repos/CppGame"
 }
