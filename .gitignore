@@ -1,0 +1,10 @@
+# Build output
+build/
+
+# Compiled objects / binaries
+*.o
+*.out
+
+# macOS / Xcode user state
+.DS_Store
+xcuserdata/
